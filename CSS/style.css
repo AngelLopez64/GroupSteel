@@ -396,18 +396,10 @@ footer span a:hover{
     border: 3px solid var(--colorP);
 }
 
-.carousel__elemento a{
+.carousel__elemento p{
     color: var(--Letras);
     padding: 10px;
     font-size: 25px;
-    border: 1px solid var(--colorP);
-	border-radius: 4px;
-	transition: all 400ms ease;
-    display: inline-block;
-}
-
-.carousel__elemento a:hover{
-    background: var(--colorP);
 }
 
 .carousel__anterior,
